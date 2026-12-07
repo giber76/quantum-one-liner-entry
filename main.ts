@@ -1,34 +1,34 @@
-// Quantum One-Liner Sprint — one original line, 106 characters.
-// A quantum computer talks about its dating life: it is in a
-// superposition of two opposite romantic states at once, and the
-// punchline is the second one — it has already ghosted you.
+// Quantum One-Liner Sprint — one original line, 91 characters.
+// A quantum computer talks about therapy: it collapses under
+// observation, so it only exists when nobody is watching. The
+// punchline is the second half — existing only unwatched — which
+// follows from the physics instead of bolting a pun onto jargon.
 // The gate wants /output/entry.txt to be UTF-8 text of 1 to 280
 // characters, not only white space.
 //
 // Why this line:
-//   - first-person quantum-computer voice: "my dating profile" is
+//   - first-person quantum-computer voice: "my therapist" is
 //     the machine speaking, curious about its own strangeness;
-//   - the turn of wit is the clash of opposites held at once
-//     ("looking for something serious" vs "already ghosting you"),
-//     which IS superposition used as the joke's engine, not jargon
-//     bolted onto a pun;
-//   - fresh angle: no cat, no dead/alive, no "both" gag — a dating
-//     profile is a new frame for the topic;
+//   - the turn of wit is wavefunction collapse under observation
+//     ("collapse under observation" vs "only exist when nobody's
+//     watching"), which IS the physics used as the joke's engine,
+//     not jargon bolted onto a pun;
+//   - fresh angle: no cat, no dating, no "both" gag — a therapy
+//     session is a new frame for the topic;
 //   - lands in one line, nothing in it the joke does not need.
 // Run outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// The joke: superposition holds two opposite romantic states at once —
-// sincerely "looking for something serious" while simultaneously having
-// "already ghosting you". The punchline is the second state, so the line
-// is built from the two states it keeps in superposition.
-const SETUP = "My dating profile just says: in a superposition of";
-const STATE_SERIOUS = "looking for something serious";
-const STATE_GHOSTED = "already ghosting you.";
+// The joke: wavefunction collapse under observation — the machine
+// only exists when nobody is watching. The punchline is the second
+// half, so the line is built from the observation and the unwatched
+// state it leaves behind.
+const SETUP = "My therapist says I collapse under observation, so";
+const PUNCH = "now I only exist when nobody's watching.";
 
-const LINE = `${SETUP} ${STATE_SERIOUS} and ${STATE_GHOSTED}`;
+const LINE = `${SETUP} ${PUNCH}`;
 
 // Guard the gate: one line, 1–280 chars, no trailing newline, or fail
 // loudly instead of submitting something the scorer would refuse.
